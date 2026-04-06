@@ -1,0 +1,4 @@
+# 与 distill-blog-skill 相同，均为可选依赖
+
+pdfminer.six>=20221105
+python-docx>=1.0.0
